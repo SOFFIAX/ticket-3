@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <form>
+        <h2>Discount Calculator</h2>
+
+        <label for="purchaseAmount">Enter purchase amount</label>
+        <input type="number" id="purchaseAmount">
+
+        <label>
+            <input type="checkbox" id="hasCoupon">Do you have a coupon?
+        </label>
+
+        <button type="button" onclick="calculateFinalPrice()">Calculate</button>
+
+        <h3 id="finalPrice"></h3>
+    </form>
+
+    <script src="js/logic.js"></script>
+</body>
+</html>
